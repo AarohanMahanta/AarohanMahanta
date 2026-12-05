@@ -1,1 +1,6 @@
-Luck always seems to be against the man who depends on it.
+
+### Aarohan Mahanta
+
+Information Systems @TUM
+
+Backend & distributed systems, EDA software & design-flow engineering.

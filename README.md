@@ -3,4 +3,4 @@
 
 Information Systems @TUM
 
-Backend & distributed systems, EDA software & design-flow engineering.
+Backend & distributed systems, ML for FinTech.

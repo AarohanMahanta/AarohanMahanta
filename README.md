@@ -3,4 +3,4 @@
 
 Information Systems @TUM
 
-Backend & distributed systems, ML for FinTech.
+Backend & distributed systems, ML for FinTech, EDA
